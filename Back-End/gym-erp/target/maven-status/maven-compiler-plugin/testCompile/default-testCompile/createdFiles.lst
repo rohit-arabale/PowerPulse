@@ -1,0 +1,17 @@
+com\gym\erp\controller\MemberControllerTest.class
+com\gym\erp\service\WorkoutHistoryServiceTest.class
+com\gym\erp\controller\TrainerControllerTest.class
+com\gym\erp\service\AdminServiceTest.class
+com\gym\erp\service\MembershipPlanServiceTest.class
+com\gym\erp\repository\MembershipPlanRepositoryTest.class
+com\gym\erp\service\TransactionServiceTest.class
+com\gym\erp\service\MemberServiceTest.class
+com\gym\erp\service\TrainerServiceTest.class
+com\gym\erp\repository\MemberRepositoryTest.class
+com\gym\erp\repository\TrainerRepositoryTest.class
+com\gym\erp\service\BMIRecordServiceTest.class
+com\gym\erp\service\ClassBookingServiceTest.class
+com\gym\erp\service\MemberMembershipServiceTest.class
+com\gym\erp\controller\AdminControllerTest.class
+com\gym\erp\repository\AdminRepositoryTest.class
+com\gym\erp\service\FitnessClassServiceTest.class

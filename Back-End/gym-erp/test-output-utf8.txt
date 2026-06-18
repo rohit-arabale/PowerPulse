@@ -1,0 +1,265 @@
+﻿11:59:41.584 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.gym.erp.controller.AdminControllerTest]: AdminControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+11:59:41.850 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.gym.erp.GymErpApplication for test class com.gym.erp.controller.AdminControllerTest
+11:59:42.004 [main] INFO org.springframework.boot.devtools.restart.RestartApplicationListener -- Restart disabled due to context in which it is running
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.7)
+
+2026-06-03T11:59:42.555+05:30  INFO 9000 --- [           main] c.g.erp.controller.AdminControllerTest   : Starting AdminControllerTest using Java 21.0.10 with PID 9000 (started by Admin in E:\PowerPulse\PowerPulse\Back-End\gym-erp)
+2026-06-03T11:59:42.557+05:30  INFO 9000 --- [           main] c.g.erp.controller.AdminControllerTest   : No active profile set, falling back to 1 default profile: "default"
+mvn.cmd : WARNING: A Java agent has been loaded dynamically (C:\Users\Admin\.m2
+\repository\net\bytebuddy\byte-buddy-agent\1.14.17\byte-buddy-agent-1.14.17.jar
+)
+At line:1 char:65
++ ... k-21.0.10'; & 'C:\Tools\apache-maven-3.9.15\bin\mvn.cmd' -f '.\gym-er ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (WARNING: A Java...nt-1.14.17.jar) 
+   :String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+WARNING: If a serviceability tool is in use, please run with 
+-XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with 
+-Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future 
+release
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader 
+classes because bootstrap classpath has been appended
+2026-06-03T11:59:45.846+05:30  INFO 9000 --- [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-06-03T11:59:45.846+05:30  INFO 9000 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-06-03T11:59:45.855+05:30  INFO 9000 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 7 ms
+2026-06-03T11:59:45.892+05:30  INFO 9000 --- [           main] c.g.erp.controller.AdminControllerTest   : Started AdminControllerTest in 3.906 seconds (process running for 5.683)
+2026-06-03T11:59:46.536+05:30  INFO 9000 --- [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.gym.erp.controller.MemberControllerTest]: MemberControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-06-03T11:59:46.557+05:30  INFO 9000 --- [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.gym.erp.GymErpApplication for test class com.gym.erp.controller.MemberControllerTest
+2026-06-03T11:59:46.564+05:30  INFO 9000 --- [           main] o.s.b.d.r.RestartApplicationListener     : Restart disabled due to context in which it is running
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.7)
+
+2026-06-03T11:59:46.620+05:30  INFO 9000 --- [           main] c.g.erp.controller.MemberControllerTest  : Starting MemberControllerTest using Java 21.0.10 with PID 9000 (started by Admin in E:\PowerPulse\PowerPulse\Back-End\gym-erp)
+2026-06-03T11:59:46.621+05:30  INFO 9000 --- [           main] c.g.erp.controller.MemberControllerTest  : No active profile set, falling back to 1 default profile: "default"
+2026-06-03T11:59:47.152+05:30  INFO 9000 --- [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-06-03T11:59:47.152+05:30  INFO 9000 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-06-03T11:59:47.153+05:30  INFO 9000 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2026-06-03T11:59:47.162+05:30  INFO 9000 --- [           main] c.g.erp.controller.MemberControllerTest  : Started MemberControllerTest in 0.598 seconds (process running for 6.953)
+2026-06-03T11:59:47.317+05:30  INFO 9000 --- [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.gym.erp.controller.TrainerControllerTest]: TrainerControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-06-03T11:59:47.329+05:30  INFO 9000 --- [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.gym.erp.GymErpApplication for test class com.gym.erp.controller.TrainerControllerTest
+2026-06-03T11:59:47.335+05:30  INFO 9000 --- [           main] o.s.b.d.r.RestartApplicationListener     : Restart disabled due to context in which it is running
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.7)
+
+2026-06-03T11:59:47.374+05:30  INFO 9000 --- [           main] c.g.e.controller.TrainerControllerTest   : Starting TrainerControllerTest using Java 21.0.10 with PID 9000 (started by Admin in E:\PowerPulse\PowerPulse\Back-End\gym-erp)
+2026-06-03T11:59:47.375+05:30  INFO 9000 --- [           main] c.g.e.controller.TrainerControllerTest   : No active profile set, falling back to 1 default profile: "default"
+2026-06-03T11:59:47.715+05:30  INFO 9000 --- [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-06-03T11:59:47.715+05:30  INFO 9000 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-06-03T11:59:47.715+05:30  INFO 9000 --- [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 0 ms
+2026-06-03T11:59:47.722+05:30  INFO 9000 --- [           main] c.g.e.controller.TrainerControllerTest   : Started TrainerControllerTest in 0.387 seconds (process running for 7.514)
+2026-06-03T11:59:47.824+05:30  INFO 9000 --- [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.gym.erp.repository.AdminRepositoryTest]: AdminRepositoryTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-06-03T11:59:47.852+05:30  INFO 9000 --- [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.gym.erp.GymErpApplication for test class com.gym.erp.repository.AdminRepositoryTest
+2026-06-03T11:59:47.856+05:30  INFO 9000 --- [           main] o.s.b.d.r.RestartApplicationListener     : Restart disabled due to context in which it is running
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.7)
+
+2026-06-03T11:59:47.876+05:30  INFO 9000 --- [           main] c.g.erp.repository.AdminRepositoryTest   : Starting AdminRepositoryTest using Java 21.0.10 with PID 9000 (started by Admin in E:\PowerPulse\PowerPulse\Back-End\gym-erp)
+2026-06-03T11:59:47.876+05:30  INFO 9000 --- [           main] c.g.erp.repository.AdminRepositoryTest   : No active profile set, falling back to 1 default profile: "default"
+2026-06-03T11:59:48.096+05:30  INFO 9000 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-06-03T11:59:48.212+05:30  INFO 9000 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 103 ms. Found 12 JPA repository interfaces.
+2026-06-03T11:59:48.281+05:30  INFO 9000 --- [           main] beddedDataSourceBeanFactoryPostProcessor : Replacing 'dataSource' DataSource bean with embedded version
+2026-06-03T11:59:48.335+05:30  INFO 9000 --- [           main] o.s.j.d.e.EmbeddedDatabaseFactory        : Starting embedded database: url='jdbc:h2:mem:5830dfbd-91aa-496e-9b51-ada1d390984c;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=false', username='sa'
+2026-06-03T11:59:48.804+05:30  INFO 9000 --- [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-06-03T11:59:48.948+05:30  INFO 9000 --- [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.4.9.Final
+2026-06-03T11:59:49.017+05:30  INFO 9000 --- [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-06-03T11:59:49.252+05:30  INFO 9000 --- [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-06-03T11:59:49.332+05:30  WARN 9000 --- [           main] org.hibernate.orm.deprecation            : HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-06-03T11:59:51.188+05:30  INFO 9000 --- [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+Hibernate: drop table if exists admins cascade 
+Hibernate: drop table if exists bmi_records cascade 
+Hibernate: drop table if exists class_bookings cascade 
+Hibernate: drop table if exists diet_plans cascade 
+Hibernate: drop table if exists fitness_classes cascade 
+Hibernate: drop table if exists member_memberships cascade 
+Hibernate: drop table if exists members cascade 
+Hibernate: drop table if exists membership_plans cascade 
+Hibernate: drop table if exists notifications cascade 
+Hibernate: drop table if exists trainers cascade 
+Hibernate: drop table if exists transactions cascade 
+Hibernate: drop table if exists workout_history cascade 
+Hibernate: create table admins (created_at timestamp(6) not null, id bigint generated by default as identity, otp_expiry timestamp(6), updated_at timestamp(6), phone varchar(15) not null, admin_id varchar(20) not null unique, first_name varchar(50) not null, last_name varchar(50) not null, username varchar(50) not null unique, email varchar(255) not null unique, image_url varchar(255), otp varchar(255), password varchar(255) not null, primary key (id))
+Hibernate: create table bmi_records (bmi float(53) not null, height_cm float(53) not null, record_date date not null, weight_kg float(53) not null, created_at timestamp(6) not null, id bigint generated by default as identity, member_id bigint not null, category varchar(20) not null check (category in ('UNDERWEIGHT','NORMAL','OVERWEIGHT','OBESE')), notes TEXT, primary key (id))
+Hibernate: create table class_bookings (booking_date date not null, created_at timestamp(6) not null, fitness_class_id bigint not null, id bigint generated by default as identity, member_id bigint, status varchar(20) not null check (status in ('PENDING_APPROVAL','BOOKED','ATTENDED','CANCELLED','NO_SHOW')), primary key (id))
+Hibernate: create table diet_plans (carbs_grams integer, fats_grams integer, protein_grams integer, total_calories integer, created_at timestamp(6) not null, id bigint generated by default as identity, member_id bigint not null, trainer_id bigint, updated_at timestamp(6), plan_name varchar(100) not null, description TEXT, primary key (id))
+Hibernate: create table fitness_classes (capacity integer not null, current_enrollment integer not null, duration_minutes integer not null, is_active boolean not null, price DECIMAL(10,2) DEFAULT 500.00 not null, scheduled_time time(6) not null, created_at timestamp(6) not null, id bigint generated by default as identity, trainer_id bigint, updated_at timestamp(6), scheduled_day varchar(10) not null check (scheduled_day in ('MONDAY','TUESDAY','WEDNESDAY','THURSDAY','FRIDAY','SATURDAY','SUNDAY')), class_type varchar(20) not null check (class_type in ('YOGA','HIIT','ZUMBA','CROSSFIT','PILATES','SPINNING','BOXING','STRENGTH')), class_name varchar(100) not null, description TEXT, primary key (id))
+Hibernate: create table member_memberships (end_date date not null, start_date date not null, created_at timestamp(6) not null, id bigint generated by default as identity, member_id bigint not null, plan_id bigint not null, payment_status varchar(20) not null check (payment_status in ('PAID','PENDING','FAILED')), status varchar(20) not null check (status in ('ACTIVE','EXPIRED','CANCELLED')), primary key (id))
+Hibernate: create table members (age integer not null, dob date not null, height_cm float(53) not null, weight_kg float(53) not null, created_at timestamp(6) not null, id bigint generated by default as identity, otp_expiry timestamp(6), updated_at timestamp(6), gender varchar(10) not null check (gender in ('MALE','FEMALE','OTHER')), phone varchar(15) not null, member_id varchar(20) not null unique, first_name varchar(50) not null, last_name varchar(50) not null, username varchar(50) not null unique, trainer_preference varchar(200), fitness_goals varchar(500), health_conditions varchar(500), email varchar(255) not null unique, image_url varchar(255), otp varchar(255), password varchar(255) not null, primary key (id))
+Hibernate: create table membership_plans (duration_days integer not null, is_active boolean not null, price numeric(10,2) not null, created_at timestamp(6) not null, id bigint generated by default as identity, updated_at timestamp(6), plan_type varchar(20) not null check (plan_type in ('MONTHLY','QUARTERLY','ANNUAL')), plan_name varchar(100) not null, description TEXT, primary key (id))
+Hibernate: create table notifications (is_read boolean not null, created_at timestamp(6) not null, id bigint generated by default as identity, recipient_type varchar(20) not null check (recipient_type in ('MEMBER','TRAINER','ADMIN','ALL')), title varchar(200) not null, message TEXT not null, primary key (id))
+Hibernate: create table trainers (created_at timestamp(6) not null, id bigint generated by default as identity, otp_expiry timestamp(6), updated_at timestamp(6), phone varchar(15) not null, trainer_id varchar(20) not null unique, first_name varchar(50) not null, last_name varchar(50) not null, username varchar(50) not null unique, certification_level varchar(100), specialization varchar(200), bio TEXT, email varchar(255) not null unique, image_url varchar(255), otp varchar(255), password varchar(255) not null, primary key (id))
+Hibernate: create table transactions (amount numeric(10,2) not null, transaction_date date not null, created_at timestamp(6) not null, id bigint generated by default as identity, member_id bigint, payment_method varchar(20) not null check (payment_method in ('CASH','CARD','UPI','NET_BANKING')), status varchar(20) not null check (status in ('COMPLETED','PENDING','FAILED','REFUNDED')), transaction_type varchar(30) not null check (transaction_type in ('MEMBERSHIP_FEE','PERSONAL_TRAINER','SUPPLEMENT','OTHER')), description varchar(500), primary key (id))
+Hibernate: create table workout_history (duration_minutes integer, reps integer, sets integer, weight_kg float(53), workout_date date not null, created_at timestamp(6) not null, id bigint generated by default as identity, member_id bigint not null, trainer_id bigint, exercise_name varchar(100) not null, notes TEXT, primary key (id))
+Hibernate: alter table if exists bmi_records add constraint FKhxb1nyjaai45f07roaq8hh0ii foreign key (member_id) references members
+Hibernate: alter table if exists class_bookings add constraint FKhuvqwnq0nwktop3eswkqx9mgl foreign key (fitness_class_id) references fitness_classes
+Hibernate: alter table if exists class_bookings add constraint FKm71d2h42w3kgeftdx4205ntrk foreign key (member_id) references members
+Hibernate: alter table if exists diet_plans add constraint FK37k5n4n3b7tl0rnkkt8qvfti7 foreign key (member_id) references members
+Hibernate: alter table if exists diet_plans add constraint FKagq38hgvm0chtx4s71fpm92ix foreign key (trainer_id) references trainers
+Hibernate: alter table if exists fitness_classes add constraint FKm9pig3mnfea65ywbh8q0uvym8 foreign key (trainer_id) references trainers
+Hibernate: alter table if exists member_memberships add constraint FK2y5eflnf9q5fwgf95gpvjl6pv foreign key (member_id) references members
+Hibernate: alter table if exists member_memberships add constraint FK3qcw2831qfxig7mjsi7jt3ois foreign key (plan_id) references membership_plans
+Hibernate: alter table if exists transactions add constraint FKsm5fuqx3871l7xsmsytjfpj2h foreign key (member_id) references members
+Hibernate: alter table if exists workout_history add constraint FKsv0xhrf48kq0f7ib2vsjj2cfh foreign key (member_id) references members
+Hibernate: alter table if exists workout_history add constraint FKq6du7xbryjt7bl9lkgfpt4v2w foreign key (trainer_id) references trainers
+2026-06-03T11:59:51.306+05:30  INFO 9000 --- [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-06-03T11:59:52.122+05:30  INFO 9000 --- [           main] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-06-03T11:59:53.098+05:30  INFO 9000 --- [           main] c.g.erp.repository.AdminRepositoryTest   : Started AdminRepositoryTest in 5.241 seconds (process running for 12.888)
+Hibernate: insert into admins (admin_id,created_at,email,first_name,image_url,last_name,otp,otp_expiry,password,phone,updated_at,username,id) values (?,?,?,?,?,?,?,?,?,?,?,?,default)
+Hibernate: select a1_0.id,a1_0.admin_id,a1_0.created_at,a1_0.email,a1_0.first_name,a1_0.image_url,a1_0.last_name,a1_0.otp,a1_0.otp_expiry,a1_0.password,a1_0.phone,a1_0.updated_at,a1_0.username from admins a1_0 where a1_0.username=?
+Hibernate: insert into admins (admin_id,created_at,email,first_name,image_url,last_name,otp,otp_expiry,password,phone,updated_at,username,id) values (?,?,?,?,?,?,?,?,?,?,?,?,default)
+Hibernate: select a1_0.id from admins a1_0 where a1_0.username=? or a1_0.email=? or a1_0.admin_id=? fetch first ? rows only
+Hibernate: select a1_0.id from admins a1_0 where a1_0.username=? or a1_0.email=? or a1_0.admin_id=? fetch first ? rows only
+Hibernate: select a1_0.id from admins a1_0 where a1_0.username=? or a1_0.email=? or a1_0.admin_id=? fetch first ? rows only
+Hibernate: select a1_0.id from admins a1_0 where a1_0.username=? or a1_0.email=? or a1_0.admin_id=? fetch first ? rows only
+Hibernate: insert into admins (admin_id,created_at,email,first_name,image_url,last_name,otp,otp_expiry,password,phone,updated_at,username,id) values (?,?,?,?,?,?,?,?,?,?,?,?,default)
+Hibernate: select a1_0.id,a1_0.admin_id,a1_0.created_at,a1_0.email,a1_0.first_name,a1_0.image_url,a1_0.last_name,a1_0.otp,a1_0.otp_expiry,a1_0.password,a1_0.phone,a1_0.updated_at,a1_0.username from admins a1_0 where a1_0.email=?
+Hibernate: insert into admins (admin_id,created_at,email,first_name,image_url,last_name,otp,otp_expiry,password,phone,updated_at,username,id) values (?,?,?,?,?,?,?,?,?,?,?,?,default)
+2026-06-03T11:59:53.535+05:30  INFO 9000 --- [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.gym.erp.repository.MemberRepositoryTest]: MemberRepositoryTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-06-03T11:59:53.545+05:30  INFO 9000 --- [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.gym.erp.GymErpApplication for test class com.gym.erp.repository.MemberRepositoryTest
+Hibernate: insert into members (age,created_at,dob,email,first_name,fitness_goals,gender,health_conditions,height_cm,image_url,last_name,member_id,otp,otp_expiry,password,phone,trainer_preference,updated_at,username,weight_kg,id) values (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,default)
+Hibernate: insert into members (age,created_at,dob,email,first_name,fitness_goals,gender,health_conditions,height_cm,image_url,last_name,member_id,otp,otp_expiry,password,phone,trainer_preference,updated_at,username,weight_kg,id) values (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,default)
+Hibernate: select m1_0.id,m1_0.age,m1_0.created_at,m1_0.dob,m1_0.email,m1_0.first_name,m1_0.fitness_goals,m1_0.gender,m1_0.health_conditions,m1_0.height_cm,m1_0.image_url,m1_0.last_name,m1_0.member_id,m1_0.otp,m1_0.otp_expiry,m1_0.password,m1_0.phone,m1_0.trainer_preference,m1_0.updated_at,m1_0.username,m1_0.weight_kg from members m1_0 where m1_0.username=?
+Hibernate: insert into members (age,created_at,dob,email,first_name,fitness_goals,gender,health_conditions,height_cm,image_url,last_name,member_id,otp,otp_expiry,password,phone,trainer_preference,updated_at,username,weight_kg,id) values (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,default)
+Hibernate: insert into members (age,created_at,dob,email,first_name,fitness_goals,gender,health_conditions,height_cm,image_url,last_name,member_id,otp,otp_expiry,password,phone,trainer_preference,updated_at,username,weight_kg,id) values (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,default)
+2026-06-03T11:59:53.625+05:30  WARN 9000 --- [           main] o.h.engine.jdbc.spi.SqlExceptionHelper   : SQL Error: 23505, SQLState: 23505
+2026-06-03T11:59:53.625+05:30 ERROR 9000 --- [           main] o.h.engine.jdbc.spi.SqlExceptionHelper   : Unique index or primary key violation: "PUBLIC.CONSTRAINT_INDEX_635 ON PUBLIC.MEMBERS(EMAIL NULLS FIRST) VALUES ( /* 3 */ 'john@gym.com' )"; SQL statement:
+insert into members (age,created_at,dob,email,first_name,fitness_goals,gender,health_conditions,height_cm,image_url,last_name,member_id,otp,otp_expiry,password,phone,trainer_preference,updated_at,username,weight_kg,id) values (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,default) [23505-224]
+Hibernate: select m1_0.id,m1_0.age,m1_0.created_at,m1_0.dob,m1_0.email,m1_0.first_name,m1_0.fitness_goals,m1_0.gender,m1_0.health_conditions,m1_0.height_cm,m1_0.image_url,m1_0.last_name,m1_0.member_id,m1_0.otp,m1_0.otp_expiry,m1_0.password,m1_0.phone,m1_0.trainer_preference,m1_0.updated_at,m1_0.username,m1_0.weight_kg from members m1_0 where m1_0.email=?
+Hibernate: insert into members (age,created_at,dob,email,first_name,fitness_goals,gender,health_conditions,height_cm,image_url,last_name,member_id,otp,otp_expiry,password,phone,trainer_preference,updated_at,username,weight_kg,id) values (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,default)
+Hibernate: select m1_0.id,m1_0.age,m1_0.created_at,m1_0.dob,m1_0.email,m1_0.first_name,m1_0.fitness_goals,m1_0.gender,m1_0.health_conditions,m1_0.height_cm,m1_0.image_url,m1_0.last_name,m1_0.member_id,m1_0.otp,m1_0.otp_expiry,m1_0.password,m1_0.phone,m1_0.trainer_preference,m1_0.updated_at,m1_0.username,m1_0.weight_kg from members m1_0 where m1_0.member_id=?
+Hibernate: select m1_0.id from members m1_0 where m1_0.email=? fetch first ? rows only
+Hibernate: insert into members (age,created_at,dob,email,first_name,fitness_goals,gender,health_conditions,height_cm,image_url,last_name,member_id,otp,otp_expiry,password,phone,trainer_preference,updated_at,username,weight_kg,id) values (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,default)
+Hibernate: select m1_0.id from members m1_0 where m1_0.email=? fetch first ? rows only
+Hibernate: insert into members (age,created_at,dob,email,first_name,fitness_goals,gender,health_conditions,height_cm,image_url,last_name,member_id,otp,otp_expiry,password,phone,trainer_preference,updated_at,username,weight_kg,id) values (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,default)
+Hibernate: select m1_0.id from members m1_0 where m1_0.username=? or m1_0.email=? or m1_0.member_id=? fetch first ? rows only
+Hibernate: select m1_0.id from members m1_0 where m1_0.username=? or m1_0.email=? or m1_0.member_id=? fetch first ? rows only
+Hibernate: select m1_0.id from members m1_0 where m1_0.username=? or m1_0.email=? or m1_0.member_id=? fetch first ? rows only
+Hibernate: select m1_0.id from members m1_0 where m1_0.username=? or m1_0.email=? or m1_0.member_id=? fetch first ? rows only
+Hibernate: insert into members (age,created_at,dob,email,first_name,fitness_goals,gender,health_conditions,height_cm,image_url,last_name,member_id,otp,otp_expiry,password,phone,trainer_preference,updated_at,username,weight_kg,id) values (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,default)
+Hibernate: select m1_0.id,m1_0.age,m1_0.created_at,m1_0.dob,m1_0.email,m1_0.first_name,m1_0.fitness_goals,m1_0.gender,m1_0.health_conditions,m1_0.height_cm,m1_0.image_url,m1_0.last_name,m1_0.member_id,m1_0.otp,m1_0.otp_expiry,m1_0.password,m1_0.phone,m1_0.trainer_preference,m1_0.updated_at,m1_0.username,m1_0.weight_kg from members m1_0 where m1_0.email=?
+2026-06-03T11:59:53.716+05:30  INFO 9000 --- [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.gym.erp.repository.MembershipPlanRepositoryTest]: MembershipPlanRepositoryTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-06-03T11:59:53.723+05:30  INFO 9000 --- [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.gym.erp.GymErpApplication for test class com.gym.erp.repository.MembershipPlanRepositoryTest
+Hibernate: insert into membership_plans (created_at,description,duration_days,is_active,plan_name,plan_type,price,updated_at,id) values (?,?,?,?,?,?,?,?,default)
+Hibernate: insert into membership_plans (created_at,description,duration_days,is_active,plan_name,plan_type,price,updated_at,id) values (?,?,?,?,?,?,?,?,default)
+Hibernate: insert into membership_plans (created_at,description,duration_days,is_active,plan_name,plan_type,price,updated_at,id) values (?,?,?,?,?,?,?,?,default)
+Hibernate: select mp1_0.id,mp1_0.created_at,mp1_0.description,mp1_0.duration_days,mp1_0.is_active,mp1_0.plan_name,mp1_0.plan_type,mp1_0.price,mp1_0.updated_at from membership_plans mp1_0 where mp1_0.is_active
+Hibernate: insert into membership_plans (created_at,description,duration_days,is_active,plan_name,plan_type,price,updated_at,id) values (?,?,?,?,?,?,?,?,default)
+Hibernate: select mp1_0.id,mp1_0.created_at,mp1_0.description,mp1_0.duration_days,mp1_0.is_active,mp1_0.plan_name,mp1_0.plan_type,mp1_0.price,mp1_0.updated_at from membership_plans mp1_0 where mp1_0.plan_type=?
+2026-06-03T11:59:53.773+05:30  INFO 9000 --- [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.gym.erp.repository.TrainerRepositoryTest]: TrainerRepositoryTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-06-03T11:59:53.781+05:30  INFO 9000 --- [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.gym.erp.GymErpApplication for test class com.gym.erp.repository.TrainerRepositoryTest
+Hibernate: insert into trainers (bio,certification_level,created_at,email,first_name,image_url,last_name,otp,otp_expiry,password,phone,specialization,trainer_id,updated_at,username,id) values (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,default)
+Hibernate: select t1_0.id from trainers t1_0 where t1_0.username=? or t1_0.email=? or t1_0.trainer_id=? fetch first ? rows only
+Hibernate: select t1_0.id from trainers t1_0 where t1_0.username=? or t1_0.email=? or t1_0.trainer_id=? fetch first ? rows only
+Hibernate: select t1_0.id from trainers t1_0 where t1_0.username=? or t1_0.email=? or t1_0.trainer_id=? fetch first ? rows only
+Hibernate: select t1_0.id from trainers t1_0 where t1_0.username=? or t1_0.email=? or t1_0.trainer_id=? fetch first ? rows only
+Hibernate: insert into trainers (bio,certification_level,created_at,email,first_name,image_url,last_name,otp,otp_expiry,password,phone,specialization,trainer_id,updated_at,username,id) values (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,default)
+Hibernate: insert into trainers (bio,certification_level,created_at,email,first_name,image_url,last_name,otp,otp_expiry,password,phone,specialization,trainer_id,updated_at,username,id) values (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,default)
+2026-06-03T11:59:53.812+05:30  WARN 9000 --- [           main] o.h.engine.jdbc.spi.SqlExceptionHelper   : SQL Error: 23505, SQLState: 23505
+2026-06-03T11:59:53.813+05:30 ERROR 9000 --- [           main] o.h.engine.jdbc.spi.SqlExceptionHelper   : Unique index or primary key violation: "PUBLIC.CONSTRAINT_INDEX_7AB5 ON PUBLIC.TRAINERS(EMAIL NULLS FIRST) VALUES ( /* 2 */ 'mark@gym.com' )"; SQL statement:
+insert into trainers (bio,certification_level,created_at,email,first_name,image_url,last_name,otp,otp_expiry,password,phone,specialization,trainer_id,updated_at,username,id) values (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,default) [23505-224]
+Hibernate: insert into trainers (bio,certification_level,created_at,email,first_name,image_url,last_name,otp,otp_expiry,password,phone,specialization,trainer_id,updated_at,username,id) values (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,default)
+Hibernate: select t1_0.id,t1_0.bio,t1_0.certification_level,t1_0.created_at,t1_0.email,t1_0.first_name,t1_0.image_url,t1_0.last_name,t1_0.otp,t1_0.otp_expiry,t1_0.password,t1_0.phone,t1_0.specialization,t1_0.trainer_id,t1_0.updated_at,t1_0.username from trainers t1_0 where t1_0.username=?
+Hibernate: insert into trainers (bio,certification_level,created_at,email,first_name,image_url,last_name,otp,otp_expiry,password,phone,specialization,trainer_id,updated_at,username,id) values (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,default)
+Hibernate: select t1_0.id,t1_0.bio,t1_0.certification_level,t1_0.created_at,t1_0.email,t1_0.first_name,t1_0.image_url,t1_0.last_name,t1_0.otp,t1_0.otp_expiry,t1_0.password,t1_0.phone,t1_0.specialization,t1_0.trainer_id,t1_0.updated_at,t1_0.username from trainers t1_0 where t1_0.email=?
+Hibernate: insert into trainers (bio,certification_level,created_at,email,first_name,image_url,last_name,otp,otp_expiry,password,phone,specialization,trainer_id,updated_at,username,id) values (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,default)
+[ERROR] Tests run: 7, Failures: 2, Errors: 1, Skipped: 0, Time elapsed: 0.302 s <<< FAILURE! -- in com.gym.erp.service.ClassBookingServiceTest
+[ERROR] com.gym.erp.service.ClassBookingServiceTest.bookClass_throwsCustomException_whenAlreadyBooked -- Time elapsed: 0.016 s <<< FAILURE!
+java.lang.AssertionError: 
+
+Expecting code to raise a throwable.
+	at com.gym.erp.service.ClassBookingServiceTest.bookClass_throwsCustomException_whenAlreadyBooked(ClassBookingServiceTest.java:117)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+
+[ERROR] com.gym.erp.service.ClassBookingServiceTest.bookClass_throwsCustomException_whenClassFull -- Time elapsed: 0.011 s <<< ERROR!
+org.mockito.exceptions.misusing.UnnecessaryStubbingException: 
+
+Unnecessary stubbings detected.
+Clean & maintainable test code requires zero unnecessary code.
+Following stubbings are unnecessary (click to navigate to relevant line of code):
+  1. -> at com.gym.erp.service.ClassBookingServiceTest.bookClass_throwsCustomException_whenClassFull(ClassBookingServiceTest.java:101)
+Please remove unnecessary stubbings or use 'lenient' strictness. More info: javadoc for UnnecessaryStubbingException class.
+	at org.mockito.junit.jupiter.MockitoExtension.afterEach(MockitoExtension.java:192)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+
+[ERROR] com.gym.erp.service.ClassBookingServiceTest.bookClass_success_whenCapacityAvailable -- Time elapsed: 0.051 s <<< FAILURE!
+Wanted but not invoked:
+classRepository.save(
+    <any com.gym.erp.entity.FitnessClass>
+);
+-> at com.gym.erp.service.ClassBookingServiceTest.bookClass_success_whenCapacityAvailable(ClassBookingServiceTest.java:91)
+
+However, there was exactly 1 interaction with this mock:
+classRepository.findById(1L);
+-> at com.gym.erp.service.ClassBookingService.bookClass(ClassBookingService.java:57)
+
+
+	at com.gym.erp.service.ClassBookingServiceTest.bookClass_success_whenCapacityAvailable(ClassBookingServiceTest.java:91)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+
+[ERROR] Failures: 
+[ERROR]   ClassBookingServiceTest.bookClass_success_whenCapacityAvailable:91 
+Wanted but not invoked:
+classRepository.save(
+    <any com.gym.erp.entity.FitnessClass>
+);
+-> at com.gym.erp.service.ClassBookingServiceTest.bookClass_success_whenCapacityAvailable(ClassBookingServiceTest.java:91)
+
+However, there was exactly 1 interaction with this mock:
+classRepository.findById(1L);
+-> at com.gym.erp.service.ClassBookingService.bookClass(ClassBookingService.java:57)
+
+
+[ERROR]   ClassBookingServiceTest.bookClass_throwsCustomException_whenAlreadyBooked:117 
+Expecting code to raise a throwable.
+[ERROR] Errors: 
+[ERROR]   ClassBookingServiceTest.bookClass_throwsCustomException_whenClassFull ╗ UnnecessaryStubbing 
+Unnecessary stubbings detected.
+Clean & maintainable test code requires zero unnecessary code.
+Following stubbings are unnecessary (click to navigate to relevant line of code):
+  1. -> at com.gym.erp.service.ClassBookingServiceTest.bookClass_throwsCustomException_whenClassFull(ClassBookingServiceTest.java:101)
+Please remove unnecessary stubbings or use 'lenient' strictness. More info: javadoc for UnnecessaryStubbingException class.
+[ERROR] Tests run: 104, Failures: 2, Errors: 1, Skipped: 0
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-surefire-plugin:3.1.2:test (default-test) on project gym-erp: There are test failures.
+[ERROR] 
+[ERROR] Please refer to E:\PowerPulse\PowerPulse\Back-End\gym-erp\target\surefire-reports for the individual test results.
+[ERROR] Please refer to dump files (if any exist) [date].dump, [date]-jvmRun[N].dump and [date].dumpstream.
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
